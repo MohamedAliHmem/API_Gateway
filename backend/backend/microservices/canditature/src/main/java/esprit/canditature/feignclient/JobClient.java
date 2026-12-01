@@ -8,6 +8,6 @@ import org.springframework.web.bind.annotation.PathVariable;
 @FeignClient(name = "JOB")
 public interface JobClient {
 
-    @GetMapping("/jobs/{id}")
+    @GetMapping("/api/jobs/{id}")
     JobResponse findById(@PathVariable("id") Long id);
 }
